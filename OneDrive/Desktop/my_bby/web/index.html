@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Little for you — Номиодоо</title>
+  <meta name="description" content="Зүгээр л чамд зориулсан жижигхэн веб. Миний хайр Номиодоо зориулав.">
+  <meta name="theme-color" content="#0b0910">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Little for you — Номиодоо">
+  <meta property="og:description" content="Зүгээр л чамд зориулсан жижигхэн веб. Миний хайр Номиодоо зориулав.">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d0b12'/%3E%3Cpath d='M32 49S17 39.8 17 29.4A8.4 8.4 0 0 1 32 24a8.4 8.4 0 0 1 15 5.4C47 39.8 32 49 32 49Z' fill='%23e8c98d'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/story.css">
+  <link rel="stylesheet" href="css/cinema.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="is-locked">
+
+  <!-- shared svg artwork -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <radialGradient id="petalGrad" cx="50%" cy="72%" r="72%">
+        <stop offset="0%" stop-color="#d9b7a9"/>
+        <stop offset="34%" stop-color="#f6eee2"/>
+        <stop offset="72%" stop-color="#fffdf7"/>
+        <stop offset="100%" stop-color="#e9ddc8"/>
+      </radialGradient>
+      <linearGradient id="stemGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#71805f"/>
+        <stop offset="100%" stop-color="#4b5741"/>
+      </linearGradient>
+      <filter id="lilyGlow" x="-40%" y="-40%" width="180%" height="180%">
+        <feGaussianBlur stdDeviation="6" result="blur"/>
+        <feMerge>
+          <feMergeNode in="blur"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+
+      <g id="lilyBloom">
+        <g class="bloom-petals">
+          <g transform="rotate(0)">
+            <path d="M0 0 C -17 -19 -22 -45 0 -68 C 22 -45 17 -19 0 0 Z" fill="url(#petalGrad)" stroke="rgba(255,253,246,.62)" stroke-width="1"/>
+            <path d="M0 -5 C -2 -24 -1 -42 0 -60" fill="none" stroke="rgba(158,126,96,.22)" stroke-width="1.1"/>
+          </g>
+          <g transform="rotate(60)">
+            <path d="M0 0 C -17 -19 -22 -45 0 -68 C 22 -45 17 -19 0 0 Z" fill="url(#petalGrad)" stroke="rgba(255,253,246,.62)" stroke-width="1"/>
+            <path d="M0 -5 C -2 -24 -1 -42 0 -60" fill="none" stroke="rgba(158,126,96,.22)" stroke-width="1.1"/>
+          </g>
+          <g transform="rotate(120)">
+            <path d="M0 0 C -17 -19 -22 -45 0 -68 C 22 -45 17 -19 0 0 Z" fill="url(#petalGrad)" stroke="rgba(255,253,246,.62)" stroke-width="1"/>
+            <path d="M0 -5 C -2 -24 -1 -42 0 -60" fill="none" stroke="rgba(158,126,96,.22)" stroke-width="1.1"/>
+          </g>
+          <g transform="rotate(180)">
+            <path d="M0 0 C -17 -19 -22 -45 0 -68 C 22 -45 17 -19 0 0 Z" fill="url(#petalGrad)" stroke="rgba(255,253,246,.62)" stroke-width="1"/>
+            <path d="M0 -5 C -2 -24 -1 -42 0 -60" fill="none" stroke="rgba(158,126,96,.22)" stroke-width="1.1"/>
+          </g>
+          <g transform="rotate(240)">
+            <path d="M0 0 C -17 -19 -22 -45 0 -68 C 22 -45 17 -19 0 0 Z" fill="url(#petalGrad)" stroke="rgba(255,253,246,.62)" stroke-width="1"/>
+            <path d="M0 -5 C -2 -24 -1 -42 0 -60" fill="none" stroke="rgba(158,126,96,.22)" stroke-width="1.1"/>
+          </g>
+          <g transform="rotate(300)">
+            <path d="M0 0 C -17 -19 -22 -45 0 -68 C 22 -45 17 -19 0 0 Z" fill="url(#petalGrad)" stroke="rgba(255,253,246,.62)" stroke-width="1"/>
+            <path d="M0 -5 C -2 -24 -1 -42 0 -60" fill="none" stroke="rgba(158,126,96,.22)" stroke-width="1.1"/>
+          </g>
+        </g>
+        <g opacity=".82">
+          <g transform="rotate(30) scale(.68)">
+            <path d="M0 0 C -17 -19 -22 -45 0 -68 C 22 -45 17 -19 0 0 Z" fill="#fffdf8" stroke="rgba(255,253,246,.5)" stroke-width="1"/>
+          </g>
+          <g transform="rotate(150) scale(.68)">
+            <path d="M0 0 C -17 -19 -22 -45 0 -68 C 22 -45 17 -19 0 0 Z" fill="#fffdf8" stroke="rgba(255,253,246,.5)" stroke-width="1"/>
+          </g>
+          <g transform="rotate(270) scale(.68)">
+            <path d="M0 0 C -17 -19 -22 -45 0 -68 C 22 -45 17 -19 0 0 Z" fill="#fffdf8" stroke="rgba(255,253,246,.5)" stroke-width="1"/>
+          </g>
+        </g>
+        <g stroke="#c9a55a" stroke-linecap="round">
+          <g transform="rotate(18)"><path d="M0 0 L0 -29" stroke-width="1.3"/><ellipse cx="0" cy="-32" rx="2.2" ry="4.6" fill="#c9a55a" stroke="none"/></g>
+          <g transform="rotate(78)"><path d="M0 0 L0 -27" stroke-width="1.3"/><ellipse cx="0" cy="-30" rx="2.2" ry="4.4" fill="#c9a55a" stroke="none"/></g>
+          <g transform="rotate(138)"><path d="M0 0 L0 -30" stroke-width="1.3"/><ellipse cx="0" cy="-33" rx="2.2" ry="4.6" fill="#c9a55a" stroke="none"/></g>
+          <g transform="rotate(198)"><path d="M0 0 L0 -27" stroke-width="1.3"/><ellipse cx="0" cy="-30" rx="2.2" ry="4.4" fill="#c9a55a" stroke="none"/></g>
+          <g transform="rotate(258)"><path d="M0 0 L0 -30" stroke-width="1.3"/><ellipse cx="0" cy="-33" rx="2.2" ry="4.6" fill="#c9a55a" stroke="none"/></g>
+          <g transform="rotate(318)"><path d="M0 0 L0 -28" stroke-width="1.3"/><ellipse cx="0" cy="-31" rx="2.2" ry="4.4" fill="#c9a55a" stroke="none"/></g>
+        </g>
+        <circle r="3.6" fill="#d8b26a"/>
+      </g>
+
+      <g id="lilySpray">
+        <g fill="none" stroke="url(#stemGrad)" stroke-width="4.5" stroke-linecap="round">
+          <path d="M206 612 C 202 474 178 334 128 196"/>
+          <path d="M206 612 C 212 466 238 336 260 230"/>
+          <path d="M206 612 C 205 502 200 330 197 150"/>
+        </g>
+        <g fill="#67745a">
+          <path d="M198 474 C 152 450 132 408 158 385 C 184 405 199 440 198 474 Z" opacity=".88"/>
+          <path d="M212 406 C 256 382 279 342 254 317 C 228 338 211 372 212 406 Z" opacity=".82"/>
+          <path d="M199 324 C 158 304 141 268 163 246 C 187 265 200 294 199 324 Z" opacity=".74"/>
+          <path d="M218 254 C 250 234 265 203 246 184 C 225 202 213 228 218 254 Z" opacity=".62"/>
+        </g>
+        <use href="#lilyBloom" transform="translate(128 196) rotate(-16) scale(1.02)"/>
+        <use href="#lilyBloom" transform="translate(260 230) rotate(16) scale(.88)"/>
+        <use href="#lilyBloom" transform="translate(197 150) rotate(2) scale(1.16)"/>
+        <g transform="translate(288 300) rotate(24) scale(.5)" opacity=".9">
+          <use href="#lilyBloom"/>
+        </g>
+      </g>
+    </defs>
+  </svg>
+
+  <!-- page veil -->
+  <div class="veil" aria-hidden="true">
+    <div class="veil__mark">N</div>
+    <div class="veil__line"><span></span></div>
+    <p class="veil__script">little for you</p>
+  </div>
+
+  <!-- unlock -->
+  <section class="lock" id="lock" aria-label="Код оруулах хэсэг">
+    <div class="lock__sky" id="lockSky" aria-hidden="true"></div>
+    <div class="lock__moon" aria-hidden="true"></div>
+    <div class="lock__mist" aria-hidden="true"></div>
+
+    <div class="lock__inner">
+      <header class="lock__header">
+        <p class="lock__kicker">a little something for you</p>
+        <h1 class="lock__brand">Little <em>for</em> you</h1>
+        <p class="lock__for">for Nomi <span class="heart-dot" aria-hidden="true"></span></p>
+      </header>
+
+      <div class="lock__card">
+        <p class="lock__label">Бидний жижигхэн нууц</p>
+        <div class="lock__dots" id="lockDots" aria-label="4 оронтой код">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="keypad" id="keypad">
+          <button type="button" data-key="1">1</button>
+          <button type="button" data-key="2">2</button>
+          <button type="button" data-key="3">3</button>
+          <button type="button" data-key="4">4</button>
+          <button type="button" data-key="5">5</button>
+          <button type="button" data-key="6">6</button>
+          <button type="button" data-key="7">7</button>
+          <button type="button" data-key="8">8</button>
+          <button type="button" data-key="9">9</button>
+          <span class="keypad__ghost" aria-hidden="true">·</span>
+          <button type="button" data-key="0">0</button>
+          <button type="button" data-key="back" class="keypad__back" aria-label="Сүүлийн цифрийг устгах">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h11a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H9L2 12z"/><path d="m11.5 9 5 6m0-6-5 6"/></svg>
+          </button>
+        </div>
+        <p class="lock__msg" id="lockMsg" aria-live="polite">4 оронтой кодоо оруулаарай 🤍</p>
+      </div>
+
+      <p class="lock__tiny">Зөвхөн чиний мэдэх тоо · дарж оруулна уу</p>
+    </div>
+  </section>
+
+  <!-- the experience -->
+  <main class="main" id="main" aria-hidden="true">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><span id="progressFill"></span></div>
+
+    <header class="topbar" id="topbar">
+      <a class="topbar__brand" href="#top" aria-label="Эхлэлд очих">
+        <span class="topbar__moon" aria-hidden="true"></span>
+        <span>little for you</span>
+      </a>
+      <button class="sound" id="soundBtn" type="button" aria-pressed="true" aria-label="Хөгжмийг хаах">
+        <span class="sound__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="sound__text">sound</span>
+      </button>
+    </header>
+
+    <nav class="chapter-nav" aria-label="Хэсгүүд">
+      <a href="#top" data-label="эхлэл"><span></span></a>
+      <a href="#letter" data-label="захиа"><span></span></a>
+      <a href="#memories" data-label="дурсамж"><span></span></a>
+      <a href="#films" data-label="кино"><span></span></a>
+      <a href="#voice" data-label="дуу хоолой"><span></span></a>
+      <a href="#finale" data-label="үргэлж"><span></span></a>
+    </nav>
+
+    <!-- intro -->
+    <section class="intro" id="top">
+      <div class="sky" id="introSky" aria-hidden="true"></div>
+      <div class="intro__halo" aria-hidden="true"></div>
+      <div class="intro__inner">
+        <p class="eyebrow eyebrow--gold reveal" style="--delay:.1s">for the one who feels like home</p>
+        <h1 class="intro__title">
+          <span class="intro__line reveal" style="--delay:.25s">Миний хайр</span>
+          <span class="intro__name reveal" style="--delay:.45s">Номиодоо</span>
+          <span class="intro__line intro__line--small reveal" style="--delay:.65s">зориулав</span>
+        </h1>
+        <p class="intro__sub reveal" style="--delay:.85s">Зарим зүйлийг үгээр хэлэхээс илүү<br>мэдрүүлэх нь дээр байдаг.</p>
+        <a class="scroll-cue reveal" href="#letter" style="--delay:1.05s">
+          <span>доош гүйлгэ</span>
+          <i aria-hidden="true"></i>
+        </a>
+      </div>
+      <p class="intro__corner" aria-hidden="true">est. the day you walked in</p>
+    </section>
+
+    <!-- letter -->
+    <section class="letter-scene" id="letter">
+      <div class="letter-scene__glow" aria-hidden="true"></div>
+      <div class="wrap letter-scene__inner">
+        <header class="section-head section-head--light reveal">
+          <span class="eyebrow eyebrow--gold">01 — захиа</span>
+          <h2>Чамд бичсэн захиа</h2>
+          <p>Бүх зүйлийг хэлж чадахгүй ч, мэдрэмжээ цаасан дээр үлдээлээ.</p>
+        </header>
+
+        <div class="envelope-wrap reveal" style="--delay:.15s">
+          <button class="envelope" id="openLetter" type="button" aria-label="Номиодоо зориулсан захиаг нээх">
+            <span class="envelope__glow" aria-hidden="true"></span>
+            <span class="envelope__body">
+              <span class="envelope__flap" aria-hidden="true"></span>
+              <span class="envelope__card" aria-hidden="true">
+                <span class="envelope__to">Номиодоо</span>
+                <span class="envelope__script">open me</span>
+                <span class="envelope__lily">
+                  <svg viewBox="0 0 60 80" aria-hidden="true"><use href="#lilyBloom" transform="translate(30 42) scale(.3)"/></svg>
+                </span>
+              </span>
+              <span class="envelope__seal" aria-hidden="true">N</span>
+            </span>
+            <span class="envelope__caption">дарж нээгээрэй</span>
+          </button>
+        </div>
+
+        <p class="letter-scene__hint reveal" style="--delay:.25s">Захиагаа уншаад доош гүйлгээрэй 🤍</p>
+        <p class="letter-scene__after" id="letterAfter">Захиагаа уншсан бол доош гүйлгээрэй — бидний дурсамжууд хүлээж байна.</p>
+      </div>
+    </section>
+
+    <!-- photos -->
+    <section class="memories" id="memories">
+      <div class="memories__top" aria-hidden="true"></div>
+      <div class="wrap">
+        <header class="section-head reveal">
+          <span class="eyebrow">02 — дурсамжууд</span>
+          <h2>Бидний жижигхэн ертөнц</h2>
+          <p>Чамтай өнгөрүүлсэн энгийн мөчүүд ч миний хувьд хамгийн үнэтэй дурсамж болдог.</p>
+        </header>
+
+        <div class="gallery" id="galleryA"></div>
+
+        <aside class="memory-note reveal" aria-label="Дурсамжийн тэмдэглэл">
+          <span class="memory-note__tape memory-note__tape--l" aria-hidden="true"></span>
+          <span class="memory-note__tape memory-note__tape--r" aria-hidden="true"></span>
+          <div class="memory-note__inner">
+            <span class="memory-note__kicker">нэг жижигхэн санаа</span>
+            <p>Эдгээр зургууд бол зүгээр нэг зураг биш.<br>Эдгээр бол бидний инээсэн, хайрласан,<br>хамтдаа байсан бүх мөч.</p>
+            <p class="memory-note__hand">Дараагийн мөчүүдээ ч хамтдаа бүтээе. 🤍</p>
+            <span class="memory-note__lily" aria-hidden="true">
+              <svg viewBox="0 0 80 110"><use href="#lilyBloom" transform="translate(40 54) scale(.38)"/></svg>
+            </span>
+          </div>
+        </aside>
+
+        <div class="gallery" id="galleryB"></div>
+
+        <p class="gallery-end reveal">
+          <span class="gallery-end__line" aria-hidden="true"></span>
+          29 мөч · бас үргэлжлэх олон мянган мөч
+          <span class="gallery-end__line" aria-hidden="true"></span>
+        </p>
+      </div>
+    </section>
+
+    <!-- cinema -->
+    <section class="films" id="films">
+      <div class="films__curtain films__curtain--left" aria-hidden="true"></div>
+      <div class="films__curtain films__curtain--right" aria-hidden="true"></div>
+      <div class="films__spot" aria-hidden="true"></div>
+      <div class="wrap">
+        <header class="section-head section-head--light reveal">
+          <span class="eyebrow eyebrow--gold">03 — кино</span>
+          <h2>Бидний жижигхэн кино</h2>
+          <p>Гурван богинохон мөч. Гэхдээ миний хувьд бүхэл бүтэн түүх.</p>
+        </header>
+
+        <div class="theater reveal" style="--delay:.15s">
+          <div class="marquee" aria-hidden="true">
+            <span class="marquee__side">✦</span>
+            <span>LITTLE CINEMA</span>
+            <span class="marquee__side">✦</span>
+          </div>
+          <div class="theater__bulbs" aria-hidden="true"></div>
+
+          <div class="screens" id="screens">
+            <figure class="film" data-film="0">
+              <div class="film__screen">
+                <video src="assets/media/moment-01.mp4" poster="assets/img/poster-01.jpg" preload="metadata" playsinline></video>
+                <div class="film__shade" aria-hidden="true"></div>
+                <button class="film__play" type="button" aria-label="Эхний бичлэгийг тоглуулах">
+                  <span class="film__play-icon" aria-hidden="true"></span>
+                  <span class="film__play-text">тоглуулах</span>
+                </button>
+                <div class="film__ui">
+                  <button class="film__mini film__toggle" type="button" aria-label="Тоглуулах эсвэл түр зогсоох">
+                    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+                    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+                  </button>
+                  <span class="film__time">0:00</span>
+                  <input class="film__seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Бичлэгийн байрлал">
+                  <button class="film__mini film__mute" type="button" aria-label="Дуу хаах">
+                    <svg class="icon-vol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7"/><path d="M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>
+                    <svg class="icon-muted" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="m16 9 5 6m0-6-5 6"/></svg>
+                  </button>
+                  <button class="film__mini film__full" type="button" aria-label="Бүтэн дэлгэцээр үзэх">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg>
+                  </button>
+                </div>
+                <span class="film__reel" aria-hidden="true">01</span>
+              </div>
+              <figcaption>
+                <span class="film__no">01</span>
+                <span class="film__title">Шөнийн алхалт</span>
+                <span class="film__dur">0:09</span>
+              </figcaption>
+            </figure>
+
+            <figure class="film" data-film="1">
+              <div class="film__screen">
+                <video src="assets/media/moment-02.mp4" poster="assets/img/poster-02.jpg" preload="metadata" playsinline></video>
+                <div class="film__shade" aria-hidden="true"></div>
+                <button class="film__play" type="button" aria-label="Хоёр дахь бичлэгийг тоглуулах">
+                  <span class="film__play-icon" aria-hidden="true"></span>
+                  <span class="film__play-text">тоглуулах</span>
+                </button>
+                <div class="film__ui">
+                  <button class="film__mini film__toggle" type="button" aria-label="Тоглуулах эсвэл түр зогсоох">
+                    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+                    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+                  </button>
+                  <span class="film__time">0:00</span>
+                  <input class="film__seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Бичлэгийн байрлал">
+                  <button class="film__mini film__mute" type="button" aria-label="Дуу хаах">
+                    <svg class="icon-vol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7"/><path d="M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>
+                    <svg class="icon-muted" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="m16 9 5 6m0-6-5 6"/></svg>
+                  </button>
+                  <button class="film__mini film__full" type="button" aria-label="Бүтэн дэлгэцээр үзэх">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg>
+                  </button>
+                </div>
+                <span class="film__reel" aria-hidden="true">02</span>
+              </div>
+              <figcaption>
+                <span class="film__no">02</span>
+                <span class="film__title">Чиний царай</span>
+                <span class="film__dur">0:08</span>
+              </figcaption>
+            </figure>
+
+            <figure class="film" data-film="2">
+              <div class="film__screen">
+                <video src="assets/media/moment-03.mp4" poster="assets/img/poster-03.jpg" preload="metadata" playsinline></video>
+                <div class="film__shade" aria-hidden="true"></div>
+                <button class="film__play" type="button" aria-label="Гурав дахь бичлэгийг тоглуулах">
+                  <span class="film__play-icon" aria-hidden="true"></span>
+                  <span class="film__play-text">тоглуулах</span>
+                </button>
+                <div class="film__ui">
+                  <button class="film__mini film__toggle" type="button" aria-label="Тоглуулах эсвэл түр зогсоох">
+                    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+                    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+                  </button>
+                  <span class="film__time">0:00</span>
+                  <input class="film__seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Бичлэгийн байрлал">
+                  <button class="film__mini film__mute" type="button" aria-label="Дуу хаах">
+                    <svg class="icon-vol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7"/><path d="M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>
+                    <svg class="icon-muted" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="m16 9 5 6m0-6-5 6"/></svg>
+                  </button>
+                  <button class="film__mini film__full" type="button" aria-label="Бүтэн дэлгэцээр үзэх">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg>
+                  </button>
+                </div>
+                <span class="film__reel" aria-hidden="true">03</span>
+              </div>
+              <figcaption>
+                <span class="film__no">03</span>
+                <span class="film__title">Хамтдаа</span>
+                <span class="film__dur">0:05</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <p class="theater__hint">Дэлгээн дээр дарж тоглуулаарай · дуугаа асаана уу 🎧</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- voice -->
+    <section class="voice" id="voice">
+      <div class="voice__petal voice__petal--1" aria-hidden="true"></div>
+      <div class="voice__petal voice__petal--2" aria-hidden="true"></div>
+      <div class="wrap voice__inner">
+        <div class="voice__copy reveal">
+          <span class="eyebrow">04 — дуу хоолой</span>
+          <h2>Миний хэлэх үг</h2>
+          <p>Бичсэн захиа минь ч гэсэн дуу хоолойгоор илүү ойр санагдах байх.</p>
+          <p class="voice__hint">Чихэвчээ зүүгээд, товч дээр дарж сонсоорой 🎧</p>
+        </div>
+
+        <div class="player reveal" style="--delay:.15s">
+          <div class="record" id="record" aria-hidden="true">
+            <div class="record__grooves"></div>
+            <div class="record__label">N</div>
+            <div class="record__arm"></div>
+          </div>
+          <div class="player__body">
+            <div class="player__top">
+              <span>voice note</span>
+              <span id="voiceDur">--:--</span>
+            </div>
+            <div class="waveform" id="waveform" aria-hidden="true"></div>
+            <div class="player__controls">
+              <button id="voiceToggle" class="player__play" type="button" aria-label="Дуу бичлэг тоглуулах">
+                <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+              </button>
+              <div class="player__meta">
+                <strong>Амраа</strong>
+                <span id="voiceTime">0:00 / --:--</span>
+              </div>
+              <span class="player__eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </div>
+            <div class="player__progress" id="voiceProgress" role="presentation"><span></span></div>
+          </div>
+          <audio id="voiceAudio" src="assets/media/voice-nomi.m4a" preload="metadata"></audio>
+        </div>
+      </div>
+    </section>
+
+    <!-- finale -->
+    <section class="finale" id="finale">
+      <div class="sky" id="finaleSky" aria-hidden="true"></div>
+      <div class="finale__moon" aria-hidden="true"></div>
+      <div class="finale__glow" aria-hidden="true"></div>
+      <div class="finale__petals" id="petals" aria-hidden="true"></div>
+
+      <div class="finale__lilies finale__lilies--left" aria-hidden="true">
+        <svg viewBox="0 0 420 620"><use href="#lilySpray"/></svg>
+      </div>
+      <div class="finale__lilies finale__lilies--right" aria-hidden="true">
+        <svg viewBox="0 0 420 620"><use href="#lilySpray"/></svg>
+      </div>
+
+      <div class="finale__inner">
+        <p class="eyebrow eyebrow--gold reveal">05 — үргэлж</p>
+        <p class="finale__script reveal" style="--delay:.1s">and if I could give you one thing...</p>
+        <h2 class="finale__title reveal" style="--delay:.2s">
+          I LOVE YOU<br>
+          <span>TO THE MOON</span><br>
+          AND BACK
+        </h2>
+        <p class="finale__mn reveal" style="--delay:.35s">Сар хүртэл ч биш...<br>буцаж ирэх замдаа ч чамайг бодно.</p>
+        <p class="finale__lily-label reveal" style="--delay:.45s">SOME LILY <span aria-hidden="true">✦</span></p>
+        <p class="finale__sign reveal" style="--delay:.55s">Үргэлж чинийх, Амраа. 🤍</p>
+        <div class="finale__actions reveal" style="--delay:.65s">
+          <button type="button" class="btn btn--gold" id="replayBtn">Дахин эхнээс үзэх</button>
+          <button type="button" class="btn btn--ghost" id="letterAgain">Захиаг дахин унших</button>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <span>made with love</span>
+        <span class="footer__dot" aria-hidden="true"></span>
+        <span>for Nomi, always</span>
+      </footer>
+    </section>
+  </main>
+
+  <!-- letter overlay -->
+  <div class="letter-overlay" id="letterOverlay" role="dialog" aria-modal="true" aria-labelledby="letterTitle" hidden>
+    <div class="letter-overlay__backdrop" data-close-letter="1"></div>
+    <button class="letter-overlay__x" id="closeLetterTop" type="button" aria-label="Захиаг хаах">×</button>
+
+    <article class="paper" role="document">
+      <div class="paper__stain paper__stain--1" aria-hidden="true"></div>
+      <div class="paper__stain paper__stain--2" aria-hidden="true"></div>
+      <div class="paper__fold" aria-hidden="true"></div>
+      <div class="paper__content">
+        <p class="paper__meta">for Nomi · always</p>
+        <h2 class="paper__to" id="letterTitle">Миний хамгийн нандин хүн болох Номиодоо. 🤍</h2>
+
+        <p>Зарим хүн бидний амьдралд зүгээр л нэг өдөр орж ирдэг ч, тэр өдрөөс хойш бүх зүйл өмнөх шигээ байхаа больдог юм байна. Чи миний амьдралд яг тийм л хүн болж ирсэн.</p>
+
+        <p>Чамтай анх ярилцаж эхэлсэн тэр өдрүүдээс өнөөдрийг хүртэлх хугацаанд би хэчнээн олон мэдрэмжийг мэдэрсэн гээч. Чамтай ярилцах жижигхэн мөчүүд, инээх шалтгаанууд, чиний хэлсэн үгс, бүр юу ч ярилгүй хамт байх тэр мэдрэмж хүртэл надад үнэ цэнтэй.</p>
+
+        <p>Магадгүй би үргэлж зөв үг хэлж чаддаггүй байх. Заримдаа чамайг ойлгохгүй байх, өөрийнхөө мэдрэмжийг зөв илэрхийлж чадахгүй үе ч гардаг. Гэхдээ нэг зүйлийг л мэдээсэй гэж хүсэж байна. Чамайг хайрлах миний сэтгэл түр зуурын нэгэн мэдрэмж биш ээ.</p>
+
+        <p>Бидэнд ойлголцохгүй үе байсан. Гэхдээ би бидний харилцааг зөвхөн сайхан өдрүүдээр нь хэмжмээргүй байна. Харин хэцүү үедээ ч бие биенээ сонсож, ойлгож, хамтдаа илүү сайн хүн болж чаддаг байгаасай гэж хүсдэг.</p>
+
+        <p>Чи миний амьдралд гэрэл нэмсэн. Өмнө нь анзаардаггүй байсан жижигхэн зүйлсийг хүртэл илүү сайхан болгосон. Зарим өдөр зүгээр л чамаас ирэх нэгхэн зурвас миний өдрийг бүхэлд нь өөрчилдөг.</p>
+
+        <p>Би чамд төгс хүн байна гэж амлаж чадахгүй. Харин чамайг ойлгохыг хичээнэ, чиний мэдрэмжийг хүндэлнэ, хамтдаа инээх олон шалтгаан бүтээнэ гэж амлаж чадна.</p>
+
+        <p>Би чамтай зөвхөн өнөөдрийн сайхан мөчүүдийг биш, маргаашийн энгийн өдрүүдийг ч хуваалцахыг хүсдэг. Хамтдаа үзэх кино, очих газрууд, сонсох дуунууд, авах зурагнууд, дурсах жижигхэн түүхүүд гээд бидний өмнө хэчнээн олон сайхан зүйл хүлээж байгаа бол.</p>
+
+        <p>Хэрвээ надаас чамд юу хүсдэг вэ гэж асуувал би их зүйл хүсэхгүй. Зүгээр л бид хоёр бие биенийхээ дэргэд өөрийнхөөрөө байж, хайрлаж, ойлголцож, нэг нэгнээ сонгосоор байгаасай.</p>
+
+        <p>Энэ захиаг уншиж байгаа яг энэ мөчид нэг зүйлийг санаарай.</p>
+
+        <p class="paper__big"><strong>Чи миний амьдралд тохиолдсон зүгээр нэг хүн биш. Чи бол би учирсандаа баярладаг, алдмааргүй, улам ихийг мэдэж, улам сайн хайрлаж сурахыг хүсдэг хүн минь.</strong></p>
+
+        <p>Чамд хайртай. Өнөөдөр ч, маргааш ч, бидний бүтээх дурсамж бүрд ч.</p>
+
+        <p class="paper__sign"><strong>Үргэлж чинийх,<br>Амраа. 🤍</strong></p>
+
+        <span class="paper__lily" aria-hidden="true">
+          <svg viewBox="0 0 80 110"><use href="#lilyBloom" transform="translate(40 54) scale(.4)"/></svg>
+        </span>
+
+        <div class="paper__actions">
+          <button type="button" class="paper__close" id="closeLetter">Захиагаа хаах</button>
+          <span class="paper__after">уншсан бол 🤍</span>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- photo lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Зургийг томоор үзэх" hidden>
+    <button class="lightbox__x" id="lightboxClose" type="button" aria-label="Хаах">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" type="button" aria-label="Өмнөх зураг">‹</button>
+    <figure class="lightbox__figure">
+      <img id="lightboxImg" src="" alt="">
+      <figcaption>
+        <span id="lightboxCaption"></span>
+        <span id="lightboxCount"></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" type="button" aria-label="Дараагийн зураг">›</button>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
