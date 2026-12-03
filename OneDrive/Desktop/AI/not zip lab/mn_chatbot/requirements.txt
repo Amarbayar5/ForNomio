@@ -1,7 +1,0 @@
-openai>=1.40
-fastapi
-uvicorn
-gradio
-scikit-learn
-numpy
-requests
