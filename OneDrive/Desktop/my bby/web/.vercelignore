@@ -1,0 +1,8 @@
+# Original source media lives in the site root; the optimized copies in
+# /assets are the ones the site actually uses. Keep deploys lean.
+/Recording.m4a
+/*.mp4
+/*.jpg
+/*.jpeg
+/*.png
+/*.heic
